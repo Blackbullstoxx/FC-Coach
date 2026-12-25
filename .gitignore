@@ -1,0 +1,5 @@
+node_modules/
+*.local
+.env*
+FC-Coach-*.json
+!tests/*.test.js
