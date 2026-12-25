@@ -14,9 +14,9 @@ Serve the directory over localhost (for example `python3 -m http.server 8000`) a
 4. Copy an existing `/FC-Coach/Backups/FC-Coach-YYYY-MM-DD-<timestamp>.json` export into the newly created `/Apps/<app name>/` root on Dropbox. The browser automatically finds the newest correctly named backup and validates its schema. Use the same naming convention for later exports. The dashboard can only read the app folder; it cannot edit records or other Dropbox files.
 5. Click **Sync Dropbox** to load the latest export. Reconnect if the short-lived session expires. For iOS, open the GitHub Pages URL in Safari and use Add to Home Screen.
 
-## Migration status
+## Primary workflow
 
-FC Coach's existing ChatGPT plugin and authenticated live database remain the authoritative source until a replacement import/write workflow has passed equivalence testing. Never operate two independent writers simultaneously. Existing snapshots are retained. The standalone engine is documented in [engine/README.md](engine/README.md). The static dashboard is intentionally read-only; corrections, screenshot extraction, profile changes and coaching happen in ChatGPT. The existing FC Coach plugin is configured to copy verified new backups into the dedicated app folder after changes, with a daily backup/synchronisation task as fallback. The first new live import is still to be verified end to end. Do not retire the existing Site until it is no longer needed by the plugin or backups.
+The deployed dashboard uses the latest verified private Dropbox snapshot. The standalone FC Coach Dropbox plugin is the primary writer; its source is in `plugin/` and the deterministic engine is in [engine/README.md](engine/README.md). After importing or correcting data, the plugin publishes a new immutable snapshot to the private backup folder and verifies the copy in the dedicated read-only Dropbox app folder. A daily verification task serves as a fallback. The legacy Site and database are held read-only as a safety net, not used to write the live dataset. The synthetic Dropbox round-trip and duplicate tests passed; the first real PS5 screenshot batch remains to be verified. No two writers should operate concurrently.
 
 ## Security
 
