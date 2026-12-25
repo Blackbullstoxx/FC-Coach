@@ -1,1 +1,27 @@
-{"$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json","name":"fc-coach-dropbox","version":"0.1.0","description":"A migration candidate for FC Coach using a private Dropbox database and a deterministic local engine, with AI analysis in ChatGPT.","author":{"name":"FC Coach"},"repository":"https://github.com/Blackbullstoxx/FC-Coach-Dashboard","extensions":{"com.openai":{"interface":{"displayName":"FC Coach Dropbox","shortDescription":"Private football analytics","longDescription":"Analyse FC 27 screenshots, validate and pair match facts, assess performance, maintain coaching focus and prepare private Dropbox snapshots without a Sites backend. Initially read-only until the verified cutover.","developerName":"FC Coach","category":"Productivity","capabilities":["Interactive"],"defaultPrompt":"Review my privately stored FC Coach data and check migration readiness.","logo":"./assets/icon.png","composerIcon":"./assets/icon.png"}}}}
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fc-coach-dropbox",
+  "version": "1.0.0",
+  "description": "FC Coach uses a private Dropbox database and a deterministic local engine, with AI analysis in ChatGPT.",
+  "author": {
+    "name": "FC Coach"
+  },
+  "repository": "https://github.com/Blackbullstoxx/FC-Coach",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "FC Coach Dropbox",
+        "shortDescription": "Private football analytics",
+        "longDescription": "Analyse FC 27 screenshots, validate and pair match facts, assess performance, maintain coaching focus and save verified private Dropbox snapshots without a Sites backend.",
+        "developerName": "FC Coach",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Review my privately stored FC Coach data and check migration readiness.",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}
