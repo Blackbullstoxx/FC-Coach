@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fc-coach-dropbox",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "FC Coach uses a private Dropbox database and a deterministic local engine, with AI analysis in ChatGPT.",
   "author": {
     "name": "FC Coach"
@@ -10,7 +10,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "FC Coach Dropbox",
+        "displayName": "FC Coach",
         "shortDescription": "Private football analytics",
         "longDescription": "Analyse FC 27 screenshots, validate and pair match facts, assess performance, maintain coaching focus and save verified private Dropbox snapshots without a Sites backend.",
         "developerName": "FC Coach",
