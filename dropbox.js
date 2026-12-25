@@ -5,7 +5,7 @@ const base=()=>new URL('./',location.href).href;
 const encode=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replaceAll('+','-').replaceAll('/','_').replaceAll('=','');
 const random=()=>encode(crypto.getRandomValues(new Uint8Array(32)));
 export const redirectUri=()=>base();
-export const getClientId=()=>localStorage.getItem(KEY)||'';
+export const getClientId=()=>localStorage.getItem(KEY)||'bz8wfbvjl44j92x';
 export const setClientId=k=>{if(!/^[a-zA-Z0-9_-]+$/.test(k))throw Error('Enter the public Dropbox app key, not an access token or app secret.');localStorage.setItem(KEY,k);};
 export function session(){try{const s=JSON.parse(sessionStorage.getItem(SESSION)||'null');if(s&&s.expiresAt>Date.now()+30000&&s.clientId===getClientId())return s;sessionStorage.removeItem(SESSION);return null}catch{return null}}
 export function signOut(){sessionStorage.removeItem(SESSION);sessionStorage.removeItem(PENDING)}
