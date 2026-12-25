@@ -16,7 +16,7 @@ Serve the directory over localhost (for example `python3 -m http.server 8000`) a
 
 ## Primary workflow
 
-The deployed dashboard uses the latest verified private Dropbox snapshot. The standalone FC Coach Dropbox plugin is the primary writer; its source is in `plugin/` and the deterministic engine is in [engine/README.md](engine/README.md). After importing or correcting data, the plugin publishes a new immutable snapshot to the private backup folder and verifies the copy in the dedicated read-only Dropbox app folder. A daily verification task serves as a fallback. The legacy Site and database are held read-only as a safety net, not used to write the live dataset. The synthetic Dropbox round-trip and duplicate tests passed; the first real PS5 screenshot batch remains to be verified. No two writers should operate concurrently.
+The deployed dashboard uses the latest verified private Dropbox snapshot. The standalone FC Coach plugin (Dropbox-based) is the primary writer; its source is in `plugin/` and the deterministic engine is in [engine/README.md](engine/README.md). After importing or correcting data, the plugin publishes a new immutable snapshot to the private backup folder and verifies the copy in the dedicated read-only Dropbox app folder. Verification and synchronisation occur after every successful change; no scheduled task is required. The legacy Site and database are held read-only as a safety net, not used to write the live dataset. The synthetic Dropbox round-trip and duplicate tests passed; the first real PS5 screenshot batch remains to be verified. No two writers should operate concurrently.
 
 ## Security
 
