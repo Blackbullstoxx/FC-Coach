@@ -3,3 +3,8 @@ node_modules/
 .env*
 FC-Coach-*.json
 !tests/*.test.js
+# Local private workflow files: never commit
+private-data/
+*.snapshot.json
+*.request.json
+*.result.json

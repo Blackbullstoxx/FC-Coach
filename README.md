@@ -1,6 +1,6 @@
 # FC Coach — static dashboard
 
-This is the read-only, browser-hosted port of the existing FC Coach performance centre. It reuses the original analysis engine, visual design, and user-owned icons. The private match data is **not part of this repository**. No external JavaScript or server is required.
+This repository contains the browser-hosted read-only dashboard and the standalone deterministic FC Coach engine in `engine/`. It reuses the original analysis engine, visual design, and user-owned icons. The private match data is **not part of this repository**. No external JavaScript or server is required.
 
 ## Local testing
 
@@ -16,7 +16,7 @@ Serve the directory over localhost (for example `python3 -m http.server 8000`) a
 
 ## Migration status
 
-FC Coach's existing ChatGPT plugin and authenticated live database remain the authoritative source until a replacement import/write workflow has passed equivalence testing. Never operate two independent writers simultaneously. Existing snapshots are retained. The static dashboard is intentionally read-only; corrections, screenshot extraction, profile changes and coaching happen in ChatGPT. A separate verified snapshot publication workflow is required to copy new exports into the dedicated app folder. Do not retire the existing Site until it is no longer needed by the plugin or backups.
+FC Coach's existing ChatGPT plugin and authenticated live database remain the authoritative source until a replacement import/write workflow has passed equivalence testing. Never operate two independent writers simultaneously. Existing snapshots are retained. The standalone engine is documented in [engine/README.md](engine/README.md). The static dashboard is intentionally read-only; corrections, screenshot extraction, profile changes and coaching happen in ChatGPT. A separate verified snapshot publication workflow is required to copy new exports into the dedicated app folder. Do not retire the existing Site until it is no longer needed by the plugin or backups.
 
 ## Security
 
