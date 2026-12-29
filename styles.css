@@ -17,3 +17,10 @@
 @media(max-width:700px){.overview-page{padding-top:12px}.overview-page header{margin-bottom:10px;gap:8px}.overview-page header h1{font-size:23px}.overview-page header .actions{gap:4px}.overview-page header .actions .secondary{display:none}.overview-page header .actions .primary{min-height:36px;padding:6px 10px;font-size:13px}.player-rating{padding:10px 12px;gap:6px 10px;margin-bottom:10px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);border-radius:11px}.rating-value{font-size:25px}.rating-label{font-size:11px}.player-rating-main small,.rating-stats span,.rating-foot{font-size:11px}.rating-stats{gap:7px}.rating-stats strong{font-size:18px}.rating-foot{padding-top:5px}.overview-metric-head{margin-bottom:6px}.overview-metric-head h2{font-size:16px}.overview-metric-head small{font-size:11px}.overview-metric-head select{font-size:13px;min-height:34px}.overview-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.overview-metric{min-height:64px;padding:7px 8px;gap:3px;border-radius:8px}.overview-metric>span{font-size:11px}.overview-metric strong{font-size:22px}.overview-metric small{font-size:10px}.overview-metric-note{font-size:10px;margin:6px 0 12px}.overview-below .panel{margin-bottom:12px}}
 @media(max-width:350px){.rating-value{font-size:22px}.rating-stats strong{font-size:16px}.overview-metric strong{font-size:19px}.overview-metric{padding:6px}.rating-stats span{font-size:9px}}
 
+
+/* Five-star estimated quality ratings */
+.star-rating{display:inline-flex;align-items:center;gap:0;white-space:nowrap;line-height:1.15;font-size:17px;font-weight:700;letter-spacing:1px;vertical-align:middle;align-self:flex-start}
+.star-rating.rating-value{font-size:clamp(24px,4vw,36px);letter-spacing:1px}
+.stars-1{color:var(--red)}.stars-2{color:#f4a65f}.stars-3{color:#f3d16f}.stars-4{color:#d5ec9a}.stars-5{color:var(--lime)}.star-empty{color:var(--muted);opacity:.65}.stars-0{color:var(--muted)}
+@media(max-width:700px){.star-rating.rating-value{font-size:25px}}
+@media(max-width:350px){.star-rating.rating-value{font-size:22px}}
